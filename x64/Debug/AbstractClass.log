@@ -1,0 +1,5 @@
+﻿  mainShape.cpp
+  Shape.cpp
+  Generating Code...
+mainShape.obj : error LNK2005: main already defined in mainEmployer.obj
+C:\Users\ypono\source\repos\pv_521\x64\Debug\AbstractClass.exe : fatal error LNK1169: one or more multiply defined symbols found
